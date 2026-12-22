@@ -1,3 +1,3 @@
 - 👋 Hi, I’m @ceco51, a.k.a. Francesco Renzini
-- 👀 I’m interested in agent-based models (ABMs), networks, evolutionary game theory, Bayesian inference, simulation-based inference and conjoint experiments.
+- 👀 I’m interested in agent-based models (ABMs) and simulation-based inference (SBI)
 - 🌱 I’m currently an Adjunct Professor of Agent-Based Modeling at the University of Milan
